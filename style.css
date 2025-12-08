@@ -110,7 +110,7 @@ body{
 }
 
 #hero{
-    background-image: url("img/hero4.png");
+    background-image: url("img/ngoai.jpg");
     height: 80vh;
     width: 100%;
     background-size: cover;
@@ -173,7 +173,7 @@ body{
     line-height: 1;
     border-radius: 4px;
     color: #ffffff;
-    background-color: #fddeee4;
+    background-color: #fddee4;
 }
 /* Doi mau Tinh Nang */
 #feature .fe-box:nth-child(2) h6{
@@ -609,7 +609,7 @@ footer .copyright{
     justify-content: space-between;
     margin: 30px;
     padding: 80px;
-    border: 1px solid #1e1e1e1;
+    border: 1px solid #1e1e1e;
 }
 #form-detail form{
     width: 65%;
@@ -623,7 +623,7 @@ footer .copyright{
     padding: 12px 15px;
     outline: none;
     margin-bottom: 20px;
-    border: 1px solid #1e1e1e1;
+    border: 1px solid #1e1e1e;
 }
 #form-detail form button{
     background-color: #008178;
